@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "ProjectMap": {
+    "49c3432a-940b-4cc5-a1fc-0a6acf8c3786": {
+      "ProjectGuid": "49c3432a-940b-4cc5-a1fc-0a6acf8c3786",
+      "DisplayName": "RabbitMQBasicExample",
+      "ColorIndex": 0
+    },
+    "62f03290-1072-4bef-8155-4679daf44c7d": {
+      "ProjectGuid": "62f03290-1072-4bef-8155-4679daf44c7d",
+      "DisplayName": "RabbitMqProducerApp",
+      "ColorIndex": 1
+    },
+    "29f5f318-6a84-4241-91be-51c9b5544331": {
+      "ProjectGuid": "29f5f318-6a84-4241-91be-51c9b5544331",
+      "DisplayName": "RabbitMqConsumerClient",
+      "ColorIndex": 2
+    },
+    "a2fe74e1-b743-11d0-ae1a-00a0c90fffc3": {
+      "ProjectGuid": "a2fe74e1-b743-11d0-ae1a-00a0c90fffc3",
+      "DisplayName": "Miscellaneous Files",
+      "ColorIndex": -1
+    },
+    "93cdb318-0977-4e2c-add3-ef2a6a372d02": {
+      "ProjectGuid": "93cdb318-0977-4e2c-add3-ef2a6a372d02",
+      "DisplayName": "RabbitMQDirectExchangeProducer",
+      "ColorIndex": 3
+    },
+    "8f3eb444-6cbd-44d5-b1ec-b555ab4bc6e6": {
+      "ProjectGuid": "8f3eb444-6cbd-44d5-b1ec-b555ab4bc6e6",
+      "DisplayName": "RabbitMQDirectExchangeConsumer",
+      "ColorIndex": 4
+    },
+    "9b9811c3-d831-4a01-aca9-45095c469e18": {
+      "ProjectGuid": "9b9811c3-d831-4a01-aca9-45095c469e18",
+      "DisplayName": "RabbitMqTopicProducer",
+      "ColorIndex": 5
+    }
+  },
+  "NextColorIndex": 6
+}

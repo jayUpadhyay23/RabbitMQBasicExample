@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "RabbitMqTopicConsumer": {
+      "commandName": "Project",
+      "commandLineArgs": "*.black.*"
+    }
+  }
+}
